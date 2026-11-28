@@ -122,23 +122,20 @@ RR/
 - Python 3.10, 3.11, 3.12, 3.13, or 3.14
 - Conda or virtual environment (recommended)
 
-### 1. Clone / Navigate to Directory
-```bash
-cd c:\Users\jeexa\Downloads\RR
-```
 
-### 2. Install Required Dependencies
+
+### 1. Install Required Dependencies
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter nbclient
 ```
 
-### 3. Run the Standalone Script
+### 2. Run the Standalone Script
 Execute the full analytical and ML pipeline from terminal:
 ```bash
 python final_code.py
 ```
 
-### 4. Interactive Jupyter Notebook
+### 3. Interactive Jupyter Notebook
 Open the notebook in JupyterLab, VS Code, or Jupyter Notebook:
 ```bash
 jupyter notebook Project.ipynb
